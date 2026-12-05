@@ -1,0 +1,8 @@
+yfinance
+pandas
+numpy
+matplotlib
+jupyter
+pyarrow
+python-igraph
+powerlaw

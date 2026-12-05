@@ -1,0 +1,10 @@
+name,coin,test_days_usable,test_coverage,train_days_usable_ge100,median_test_fills,median_test_books,eligible
+SMSN,xyz:SMSN,37,1.0,84,124470.0,1440.0,True
+MSTR,xyz:MSTR,37,1.0,84,33702.0,1440.0,True
+MRVL,xyz:MRVL,37,1.0,84,43668.0,1440.0,True
+MRNA,xyz:MRNA,37,1.0,54,43884.0,1440.0,True
+CBRS,xyz:CBRS,37,1.0,84,40082.0,1440.0,True
+KIOXIA,xyz:KIOXIA,37,1.0,84,62996.0,1440.0,True
+COIN,xyz:COIN,37,1.0,84,19396.0,1440.0,True
+LITE,xyz:LITE,37,1.0,84,18990.0,1440.0,True
+RKLB,xyz:RKLB,37,1.0,84,26200.0,1440.0,True

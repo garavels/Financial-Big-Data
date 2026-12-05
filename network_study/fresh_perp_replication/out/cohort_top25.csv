@@ -1,0 +1,26 @@
+rank,coin,base,category,sector,med_notional,days,med_bars,coverage_ok,eligible,in_orig17,flag
+1,xyz:SKHX,SKHX,stock_foreign,semis,335372371.32866,31,1440,True,True,True,foreign-listed (KR/TW/JP/CN)
+2,xyz:SNDK,SNDK,stock_us,semis,183071855.7544,31,1440,True,True,True,
+3,xyz:MU,MU,stock_us,semis,125468706.4266,31,1438,True,True,True,
+4,xyz:NVDA,NVDA,stock_us,semis,108204159.57464,31,1438,True,True,True,
+5,xyz:GOOGL,GOOGL,stock_us,bigtech,60392791.12465,31,1440,True,True,True,
+6,xyz:SMSN,SMSN,stock_foreign,tech_samsung,48363832.07759,31,1416,True,True,False,foreign-listed (KR/TW/JP/CN)
+7,xyz:INTC,INTC,stock_us,semis,47658996.83134,31,1429,True,True,True,
+8,xyz:TSLA,TSLA,stock_us,auto_ev,40620780.206829995,31,1426,True,True,True,
+9,xyz:META,META,stock_us,bigtech,38662196.50202,31,1364,True,True,True,
+10,xyz:CRCL,CRCL,stock_us,crypto_adj,37227508.040335,31,1397,True,True,True,
+11,xyz:AMD,AMD,stock_us,semis,35009685.06171,31,1419,True,True,True,
+12,xyz:NBIS,NBIS,stock_us,datacenter,34732718.154,31,1398,True,True,True,
+13,xyz:AAPL,AAPL,stock_us,bigtech,28279003.759760004,31,1288,True,True,True,
+14,xyz:MSFT,MSFT,stock_us,bigtech,20434990.97562,31,1232,True,True,True,
+15,xyz:CRWV,CRWV,stock_us,datacenter,19559105.40239,31,1329,True,True,True,
+16,xyz:MSTR,MSTR,stock_us,crypto_adj,18786284.30927,31,1138,True,True,False,
+17,xyz:MRVL,MRVL,stock_us,semis,17966025.073599998,31,1338,True,True,False,
+18,xyz:AMZN,AMZN,stock_us,bigtech,16943153.66736,31,1311,True,True,True,
+19,xyz:MRNA,MRNA,stock_us,healthcare,16014778.3822,31,1249,True,True,False,
+20,xyz:CBRS,CBRS,stock_us,semis,12711607.72241,31,1182,True,True,False,
+21,xyz:KIOXIA,KIOXIA,stock_foreign,semis,8923296.327478,31,1190,True,True,False,foreign-listed (KR/TW/JP/CN)
+22,xyz:COIN,COIN,stock_us,crypto_adj,7433988.85117,31,1095,True,True,False,
+23,xyz:LITE,LITE,stock_us,tech_optical,7338880.25125,31,1048,True,True,False,
+24,xyz:RKLB,RKLB,stock_us,space,7267986.93096,31,964,True,True,False,
+25,xyz:HOOD,HOOD,stock_us,crypto_adj,7056437.268693,31,1132,True,True,True,

@@ -1,0 +1,9 @@
+kind,date,ok,n_rows,n_row_groups,cols,secs,n_xyz,orig17_present,orig17_missing
+fills,2026-04-29,True,2322420.0,3.0,"coin,dex,asset_class,base_symbol,quote_symbol,price,size,side,timestamp,direction,realized_pnl,tx_hash,order_id,trade_id,fee,fee_token,address,crossed,start_position,client_order_id",1.3,,,
+fills,2026-06-15,True,3060482.0,3.0,"coin,dex,asset_class,base_symbol,quote_symbol,price,size,side,timestamp,direction,realized_pnl,tx_hash,order_id,trade_id,fee,fee_token,address,crossed,start_position,client_order_id",1.4,,,
+books,2026-04-29,True,470880.0,3.0,"coin,dex,time,block_time_ms,block_number,bids,asks",1.2,,,
+books,2026-06-15,True,473977.0,3.0,"coin,dex,time,block_time_ms,block_number,bids,asks",1.1,,,
+candles,2026-04-29,True,302538.0,2.0,"minute,coin,dex,asset_class,open,high,low,close,volume",0.8,,,
+candles,2026-06-15,True,315905.0,2.0,"minute,coin,dex,asset_class,open,high,low,close,volume",1.2,,,
+fills_coins,2026-04-29,True,,,,,48.0,"xyz:NVDA,xyz:TSLA,xyz:GOOGL,xyz:INTC,xyz:AMD,xyz:MU,xyz:AAPL,xyz:MSFT,xyz:AMZN,xyz:META,xyz:HOOD,xyz:SNDK,xyz:SKHX,xyz:CRCL,xyz:CRWV","xyz:SPCX,xyz:NBIS"
+fills_coins,2026-06-15,True,,,,,75.0,"xyz:NVDA,xyz:TSLA,xyz:GOOGL,xyz:INTC,xyz:AMD,xyz:MU,xyz:AAPL,xyz:MSFT,xyz:AMZN,xyz:META,xyz:HOOD,xyz:SNDK,xyz:SKHX,xyz:CRCL,xyz:SPCX,xyz:NBIS,xyz:CRWV",

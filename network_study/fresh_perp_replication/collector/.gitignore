@@ -1,0 +1,6 @@
+raw*/
+smoke_raw/
+*.jsonl
+__pycache__/
+*.pyc
+.pytest_cache/
