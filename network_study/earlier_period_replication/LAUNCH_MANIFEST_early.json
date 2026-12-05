@@ -1,0 +1,31 @@
+{
+  "study": "earlier_period_replication",
+  "launched_utc": "2026-12-04T19:24:00Z",
+  "wall_clock_cap_hours": 4,
+  "deadline_utc": "2026-12-04T23:24:00Z",
+  "source": "https://huggingface.co/datasets/Hydromancer/hyperliquid-reservoir/resolve/main (public, no auth)",
+  "configs": {
+    "fills": "fills_perp/xyz/fills_perp_xyz_<date>.parquet",
+    "books": "orderbooks_perps/orderbooks_perps_<date>.parquet",
+    "candles": "candles_1m/candles_1m_<date>.parquet"
+  },
+  "dates_utc": {
+    "fills": ["2026-04-29", "2026-06-30"],
+    "books": ["2026-04-29", "2026-07-01"],
+    "candles": ["2026-04-29", "2026-07-01"]
+  },
+  "coins": "original 17 (network_study/config.py COINS)",
+  "processes": {
+    "fills":   {"pid": 13283, "cmd": "extract_early.py fills 0 1 8",   "log": "ex_fills.log"},
+    "books":   {"pid": 13376, "cmd": "extract_early.py books 0 1 4",   "log": "ex_books.log"},
+    "candles": {"pid": 13503, "cmd": "extract_early.py candles 0 1 2", "log": "ex_candles.log"}
+  },
+  "resume": "per-day parquet outputs; rerun same command skips completed days",
+  "monitor": "tail -f ex_{fills,books,candles}.log; count files in data/clean/hyperliquid/<kind>/",
+  "stop": "kill <pid> (completed day files are kept; in-flight day is lost)",
+  "notes": [
+    "books/candles extend to 2026-07-01 so June-30 late-day target windows are covered",
+    "fills stop at 2026-06-30 (no labels needed past test end)",
+    "nohup-detached, no restart, no daemon"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "run": "qual48h-20261203",
+  "purpose": "48-hour read-only collector qualification (TEST ONLY). No forecast scoring, no deployment beyond this single bounded process.",
+  "pid": 51032,
+  "started_utc": "2026-12-03T21:38:20Z",
+  "deadline_utc": "2026-12-05T21:38:20Z",
+  "deadline_rule": "process self-terminates via --minutes 2880; NO restart will be launched past this deadline",
+  "command": "cd network_study/fresh_perp_replication/collector && ../../../.venv/bin/python -m hlcol.cli collect --coins all --minutes 2880 --out raw/qual48h-20261203 --max-gb 20",
+  "log": "raw/qual48h-20261203.log",
+  "out_dir": "raw/qual48h-20261203",
+  "heartbeat": "raw/qual48h-20261203/heartbeat.json (rewritten ~every 30s while messages flow)",
+  "lock": "raw/qual48h-20261203/collector.lock (pid 51032; duplicate runs refused with exit 3)",
+  "stop_command": "kill 51032   # SIGTERM -> flush_all + health.json + exit 0",
+  "status_check": "ps -p 51032 ; cat raw/qual48h-20261203/heartbeat.json",
+  "post_run": "python -m hlcol.cli qualify --dir raw/qual48h-20261203   # writes qualification_report.json",
+  "universe": "26 instruments = orig-17 primary + top-25 new (config.COINS), venue xyz:",
+  "streams": ["WS trades (both wallet sides, pseudonymized)", "WS l2Book top-20 (~1 update/12s/coin observed)", "REST candleSnapshot 1m closed bars"],
+  "bounds": {"max_gb": 20, "extrapolated_need_gb_48h": 1.0, "free_gb_at_launch": 78},
+  "preflight_evidence": {
+    "unit_tests": "17/17 pass via python -m hlcol.cli test",
+    "all26_smoke": "raw/smoke26d: 10643 trades, 1534 books, 539 candles, 0 gaps, 0 corrupt, exit 0, all 26 coins all 3 streams",
+    "feed_vs_candle": "vol_ratio_median=1.0 and px_inside_candle_range=1.0 for all 26 coins (boundary-minute count diffs only)",
+    "storage_rate": "2.2 MB / 12 min -> ~0.45 GB/day -> ~0.9 GB/48h",
+    "bugs_fixed_this_session": [
+      "cli test path (hlcol/tests -> collector/tests)",
+      "gap from/to semantics: opens at disconnect, closes at resubscribe recovery",
+      "gap records missing ts_ms -> epoch partition (fixed)",
+      "--coins all literal bug -> now maps to config.COINS + unknown-coin warning",
+      "heartbeat only on WS idle timeout -> now timer-driven in _dispatch",
+      "subscribe burst reconnect-storm -> 100ms stagger (verified live)",
+      "sys.exit(dict) exit-code bug",
+      "flush_sec dead config wired",
+      "qualify coin prefix xyz: mismatch"
+    ]
+  },
+  "known_limitations": [
+    "smoke26d ran before heartbeat-timer fix: no health parquet in that capture (data streams unaffected)",
+    "Mac sleep: WS trades/books during sleep are lost; silent_interval gap flags the outage; candles self-heal via REST lookback",
+    "users[] buyer/seller order and side A/B semantics unverified (flagged in records)",
+    "WS-vs-reservoir schema equivalence NOT established (trades_ws_only variant)"
+  ],
+  "mac_sleep_risk": "If the Mac sleeps, expect flagged silent_interval gaps and lost WS prints; candles recover via lookback. Sleep settings unchanged per instructions."
+}

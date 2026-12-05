@@ -1,0 +1,16 @@
+tag,family,set,stage,val_mse,param
+NVDA,ridge,B,family_select,1.5600060460319612e-11,0.3
+NVDA,hgb,B,family_select,1.5237259979177572e-11,"{'learning_rate': 0.03, 'max_leaf_nodes': 15, 'l2_regularization': 1.0}"
+TSLA,ridge,B,family_select,2.5991191795185455e-11,100
+TSLA,hgb,B,family_select,3.895475099654887e-11,"{'learning_rate': 0.03, 'max_leaf_nodes': 15, 'l2_regularization': 0.0}"
+GOOGL,ridge,B,family_select,9.223480386067817e-11,0.3
+GOOGL,hgb,B,family_select,1.0237377236811176e-10,"{'learning_rate': 0.03, 'max_leaf_nodes': 15, 'l2_regularization': 0.0}"
+NVDA,ridge,B,tune,1.5600060460319612e-11,0.3
+NVDA,ridge,C,tune,1.5824879903560398e-11,0.3
+NVDA,ridge,A,tune,1.565207753511576e-11,0.3
+TSLA,ridge,B,tune,2.5991191795185455e-11,100
+TSLA,ridge,C,tune,2.4745843144209175e-11,100
+TSLA,ridge,A,tune,2.896837560326405e-11,100
+GOOGL,ridge,B,tune,9.223480386067817e-11,0.3
+GOOGL,ridge,C,tune,9.20609206289388e-11,0.3
+GOOGL,ridge,A,tune,8.92651279952547e-11,0.3

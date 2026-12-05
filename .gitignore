@@ -1,0 +1,40 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor noise
+.DS_Store
+
+# Logs
+*.log
+
+# Secrets and local credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Raw and intermediate market data (large; re-downloadable or regenerable)
+data/
+/network_study/fresh_perp_replication/collector/raw/
+/network_study/fresh_perp_replication/collector/hlcol/raw_smoke/
+
+# Bulky prediction outputs, model checkpoints, and binary intermediates
+*.parquet
+*.pkl
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.arrow
+*.feather
+*.h5
+*.hdf5
+*.sqlite
+*.db
