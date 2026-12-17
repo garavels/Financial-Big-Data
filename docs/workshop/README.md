@@ -1,5 +1,9 @@
 # Equity-Perpetuals Workshop — Project Record
 
+For the subsequent rolling-calibration experiments, see the
+[run instructions](ROLLING.md) and [comparison tables](ROLLING_RESULTS.md).
+The original static experiment record follows.
+
 This directory is the durable record of the "network information in equity
 perpetual futures" workshop project: what was asked, what data was used,
 what was actually run, and what the saved outputs say. It links to the real

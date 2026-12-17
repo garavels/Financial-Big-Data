@@ -1,0 +1,22 @@
+{
+  "books": {
+    "files": 187,
+    "bytes": 152155202
+  },
+  "fills": {
+    "files": 186,
+    "bytes": 3427257471
+  },
+  "trades": {
+    "files": 4111,
+    "bytes": 1755427945
+  },
+  "xu": {
+    "files": 186,
+    "bytes": 141519093
+  },
+  "network": {
+    "files": 4070,
+    "bytes": 117140785
+  }
+}
