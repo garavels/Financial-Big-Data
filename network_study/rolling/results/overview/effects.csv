@@ -1,0 +1,73 @@
+panel,cohort,effect,mode,a,b,aggregation,pct,lo,hi,better,names,days,rows
+oct17,Oct–Nov · original 17,Wallet activity,static,static_ridge_XPU,static_ridge_XP,equal_name,-1.061565858611561,-1.2171768845459918,-0.8468809393291434,16,17,37,181084
+oct17,Oct–Nov · original 17,Wallet activity,static,static_ridge_XPU,static_ridge_XP,pooled,-1.1172940538861864,-1.3709618219172692,-0.8132125254769649,16,17,37,181084
+oct17,Oct–Nov · original 17,Wallet activity,rolling,rolling_ridge_XPU,rolling_ridge_XP,equal_name,-1.0562928896425037,-1.28642499545538,-0.5424575856975202,17,17,37,181084
+oct17,Oct–Nov · original 17,Wallet activity,rolling,rolling_ridge_XPU,rolling_ridge_XP,pooled,-1.197359971475831,-1.503193000859006,-0.766669743832682,17,17,37,181084
+oct17,Oct–Nov · original 17,Network beyond wallets,static,static_ridge_XPZ,static_ridge_XPU,equal_name,-0.0620377510666648,-0.2235306916392962,0.1319878406230163,8,17,37,181084
+oct17,Oct–Nov · original 17,Network beyond wallets,static,static_ridge_XPZ,static_ridge_XPU,pooled,-0.0643538712031599,-0.3170814074521724,0.2112497911458538,8,17,37,181084
+oct17,Oct–Nov · original 17,Network beyond wallets,rolling,rolling_ridge_XPZ,rolling_ridge_XPU,equal_name,0.0501934157624901,-0.1721620649662781,0.2211203009256633,9,17,37,181084
+oct17,Oct–Nov · original 17,Network beyond wallets,rolling,rolling_ridge_XPZ,rolling_ridge_XPU,pooled,-0.1029596579759983,-0.2861736433123357,0.1395429059384411,9,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with peer PCA,static,static_ridge_XPUF,static_ridge_XPF,equal_name,-0.8998980539202868,-1.0285398885432484,-0.7229785919983137,16,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with peer PCA,static,static_ridge_XPUF,static_ridge_XPF,pooled,-0.8773841273680971,-1.0185256992366083,-0.7124801083064504,16,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with peer PCA,rolling,rolling_ridge_XPUF,rolling_ridge_XPF,equal_name,-0.7764169560534233,-1.035358678480706,-0.2649444371043788,16,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with peer PCA,rolling,rolling_ridge_XPUF,rolling_ridge_XPF,pooled,-0.8104158549901985,-1.0884447342689885,-0.4269715380845675,16,17,37,181084
+oct17,Oct–Nov · original 17,Wallets for 5-min returns,static,static_ridge_XPU,static_ridge_XP,equal_name,0.0263963198597084,0.0058431144221072,0.0527082776934949,4,17,37,181118
+oct17,Oct–Nov · original 17,Wallets for 5-min returns,static,static_ridge_XPU,static_ridge_XP,pooled,0.0271088528706053,-0.000264994560816,0.0583598898399095,4,17,37,181118
+oct17,Oct–Nov · original 17,Wallets for 5-min returns,rolling,rolling_ridge_XPU,rolling_ridge_XP,equal_name,0.0723494397707841,0.0349343854013489,0.1447823021953258,4,17,37,181118
+oct17,Oct–Nov · original 17,Wallets for 5-min returns,rolling,rolling_ridge_XPU,rolling_ridge_XP,pooled,0.0931820713888198,0.0560939436919138,0.1356230280297693,4,17,37,181118
+oct17,Oct–Nov · original 17,Wallets with boosted trees,static,static_hgb_XPUF,static_hgb_XPF,equal_name,-0.844903564359309,-1.7094741245116964,0.216137337733956,11,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with boosted trees,static,static_hgb_XPUF,static_hgb_XPF,pooled,-0.5989688740037136,-1.367646837337393,0.2527405476468949,11,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with boosted trees,rolling,rolling_hgb_XPUF,rolling_hgb_XPF,equal_name,-1.060523934683678,-3.039086709084064,0.6193731446298804,15,17,37,181084
+oct17,Oct–Nov · original 17,Wallets with boosted trees,rolling,rolling_hgb_XPUF,rolling_hgb_XPF,pooled,-1.0835649831530958,-2.762315870727278,0.4850611164749264,15,17,37,181084
+oct17,Oct–Nov · original 17,Trees versus Ridge with PCA,static,static_hgb_XPF,static_ridge_XPF,equal_name,-4.397938897292614,-16.4687348854697,8.026892766787922,14,17,37,181084
+oct17,Oct–Nov · original 17,Trees versus Ridge with PCA,static,static_hgb_XPF,static_ridge_XPF,pooled,-4.013246101770429,-15.094482994447464,7.010578165417792,14,17,37,181084
+oct17,Oct–Nov · original 17,Trees versus Ridge with PCA,rolling,rolling_hgb_XPF,rolling_ridge_XPF,equal_name,-3.368378604247844,-14.835304194554666,7.647249174000159,12,17,37,181084
+oct17,Oct–Nov · original 17,Trees versus Ridge with PCA,rolling,rolling_hgb_XPF,rolling_ridge_XPF,pooled,-3.498560807207418,-13.074974718940638,5.468940226165089,12,17,37,181084
+oct9,Oct–Nov · additional 9,Wallet activity,static,static_ridge_XPU,static_ridge_XP,equal_name,-0.9104844541406858,-1.0815367320733316,-0.6707982044955704,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallet activity,static,static_ridge_XPU,static_ridge_XP,pooled,-0.953219400004035,-1.1459862191992511,-0.7241586166747409,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallet activity,rolling,rolling_ridge_XPU,rolling_ridge_XP,equal_name,-1.163542840219995,-1.339415165734274,-0.8834806816883043,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallet activity,rolling,rolling_ridge_XPU,rolling_ridge_XP,pooled,-1.241844160363692,-1.4885328622143534,-0.9243696582320764,9,9,37,95868
+oct9,Oct–Nov · additional 9,Network beyond wallets,static,static_ridge_XPZ,static_ridge_XPU,equal_name,-0.8603203233749118,-1.0877778723546592,-0.5475906754671178,5,9,37,95868
+oct9,Oct–Nov · additional 9,Network beyond wallets,static,static_ridge_XPZ,static_ridge_XPU,pooled,-1.4126448076999587,-1.7161603270761754,-1.1437252483244087,5,9,37,95868
+oct9,Oct–Nov · additional 9,Network beyond wallets,rolling,rolling_ridge_XPZ,rolling_ridge_XPU,equal_name,-0.2802294177928359,-0.5416511324124926,0.0708218841342245,3,9,37,95868
+oct9,Oct–Nov · additional 9,Network beyond wallets,rolling,rolling_ridge_XPZ,rolling_ridge_XPU,pooled,-0.4110939771168609,-0.7978132110487696,0.0287795520613531,3,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with peer PCA,static,static_ridge_XPUF,static_ridge_XPF,equal_name,-0.7388977903853757,-0.8400128386890708,-0.6020924747885853,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with peer PCA,static,static_ridge_XPUF,static_ridge_XPF,pooled,-0.6268331778092939,-0.7406452627660822,-0.4720956900963264,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with peer PCA,rolling,rolling_ridge_XPUF,rolling_ridge_XPF,equal_name,-0.9499006192922173,-1.0824907125569472,-0.7833664376604831,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with peer PCA,rolling,rolling_ridge_XPUF,rolling_ridge_XPF,pooled,-0.9735872701025938,-1.1511913895447343,-0.7688844300701658,9,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets for 5-min returns,static,static_ridge_XPU,static_ridge_XP,equal_name,0.0455794785291242,-0.0151291878748972,0.1070388870846928,3,9,37,95886
+oct9,Oct–Nov · additional 9,Wallets for 5-min returns,static,static_ridge_XPU,static_ridge_XP,pooled,0.0475050333211601,-0.015462496216437,0.1069980746526971,3,9,37,95886
+oct9,Oct–Nov · additional 9,Wallets for 5-min returns,rolling,rolling_ridge_XPU,rolling_ridge_XP,equal_name,0.1192394088271381,0.0580678649333231,0.1869278429590831,0,9,37,95886
+oct9,Oct–Nov · additional 9,Wallets for 5-min returns,rolling,rolling_ridge_XPU,rolling_ridge_XP,pooled,0.1332926896000952,0.0656384456182052,0.2052315696521083,0,9,37,95886
+oct9,Oct–Nov · additional 9,Wallets with boosted trees,static,static_hgb_XPUF,static_hgb_XPF,equal_name,-0.2725403989360386,-0.8762076470462885,0.2956597330472519,4,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with boosted trees,static,static_hgb_XPUF,static_hgb_XPF,pooled,0.1464642994805975,-0.6631492773387156,0.780544493118625,4,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with boosted trees,rolling,rolling_hgb_XPUF,rolling_hgb_XPF,equal_name,-0.3839800856321456,-0.902065427732509,0.3064696711399902,4,9,37,95868
+oct9,Oct–Nov · additional 9,Wallets with boosted trees,rolling,rolling_hgb_XPUF,rolling_hgb_XPF,pooled,-0.6347331692769687,-1.4486055878082598,0.1996126381467092,4,9,37,95868
+oct9,Oct–Nov · additional 9,Trees versus Ridge with PCA,static,static_hgb_XPF,static_ridge_XPF,equal_name,-3.518476117276401,-13.962973206748522,8.086286521023203,6,9,37,95868
+oct9,Oct–Nov · additional 9,Trees versus Ridge with PCA,static,static_hgb_XPF,static_ridge_XPF,pooled,-2.445770567064265,-12.213656895611804,7.588419619741739,6,9,37,95868
+oct9,Oct–Nov · additional 9,Trees versus Ridge with PCA,rolling,rolling_hgb_XPF,rolling_ridge_XPF,equal_name,-8.681736618325242,-15.392863212456556,-2.5434097596189384,9,9,37,95868
+oct9,Oct–Nov · additional 9,Trees versus Ridge with PCA,rolling,rolling_hgb_XPF,rolling_ridge_XPF,pooled,-7.935748670270504,-14.264601927603918,-1.6094863254788594,9,9,37,95868
+june15,June · 15 contracts,Wallet activity,static,static_ridge_XPU,static_ridge_XP,equal_name,0.7174778008126921,0.1140176390200208,1.7704368314317405,11,15,29,125220
+june15,June · 15 contracts,Wallet activity,static,static_ridge_XPU,static_ridge_XP,pooled,2.6677275821706203,1.2676058927374896,4.695749980920276,11,15,29,125220
+june15,June · 15 contracts,Wallet activity,rolling,rolling_ridge_XPU,rolling_ridge_XP,equal_name,-0.4097446389376634,-0.5806956822995776,-0.2019162750452044,13,15,29,125220
+june15,June · 15 contracts,Wallet activity,rolling,rolling_ridge_XPU,rolling_ridge_XP,pooled,-0.24716641381054,-0.6277333421605774,0.2009306238507645,13,15,29,125220
+june15,June · 15 contracts,Network beyond wallets,static,static_ridge_XPZ,static_ridge_XPU,equal_name,0.6193702298396043,0.37426463939441,0.894596504918232,6,15,29,125220
+june15,June · 15 contracts,Network beyond wallets,static,static_ridge_XPZ,static_ridge_XPU,pooled,1.2031070621749906,0.7263504109733127,1.7960808698692403,6,15,29,125220
+june15,June · 15 contracts,Network beyond wallets,rolling,rolling_ridge_XPZ,rolling_ridge_XPU,equal_name,0.2464398367860373,-0.0037268109287179,0.5616531735482851,5,15,29,125220
+june15,June · 15 contracts,Network beyond wallets,rolling,rolling_ridge_XPZ,rolling_ridge_XPU,pooled,0.3287585126652725,0.0225454685804238,0.6978285408420604,5,15,29,125220
+june15,June · 15 contracts,Wallets with peer PCA,static,static_ridge_XPUF,static_ridge_XPF,equal_name,0.5528628241708522,0.0733282757769021,1.356363761917894,11,15,29,125220
+june15,June · 15 contracts,Wallets with peer PCA,static,static_ridge_XPUF,static_ridge_XPF,pooled,2.239427869629851,1.125321231261981,3.839585800341738,11,15,29,125220
+june15,June · 15 contracts,Wallets with peer PCA,rolling,rolling_ridge_XPUF,rolling_ridge_XPF,equal_name,-0.3112969317987672,-0.4675440735240204,-0.137740615129554,13,15,29,125220
+june15,June · 15 contracts,Wallets with peer PCA,rolling,rolling_ridge_XPUF,rolling_ridge_XPF,pooled,-0.1384841617483867,-0.5188108104722952,0.2979349527041851,13,15,29,125220
+june15,June · 15 contracts,Wallets for 5-min returns,static,static_ridge_XPU,static_ridge_XP,equal_name,0.1693391969530829,0.1307779371635725,0.2298020846151652,1,15,29,125250
+june15,June · 15 contracts,Wallets for 5-min returns,static,static_ridge_XPU,static_ridge_XP,pooled,0.2773347843625595,0.1928675520127437,0.3926965328021642,1,15,29,125250
+june15,June · 15 contracts,Wallets for 5-min returns,rolling,rolling_ridge_XPU,rolling_ridge_XP,equal_name,0.1194529429452817,0.072102013204668,0.1759978908038353,1,15,29,125250
+june15,June · 15 contracts,Wallets for 5-min returns,rolling,rolling_ridge_XPU,rolling_ridge_XP,pooled,0.178660249245488,0.1036000559589772,0.2636594581433309,1,15,29,125250
+june15,June · 15 contracts,Wallets with boosted trees,static,static_hgb_XPUF,static_hgb_XPF,equal_name,1.1124747471879068,0.2570675640828825,2.1085713646010715,7,15,29,125220
+june15,June · 15 contracts,Wallets with boosted trees,static,static_hgb_XPUF,static_hgb_XPF,pooled,2.9952890256762954,1.7499177428056951,4.500861982200019,7,15,29,125220
+june15,June · 15 contracts,Wallets with boosted trees,rolling,rolling_hgb_XPUF,rolling_hgb_XPF,equal_name,0.3451228651050986,-0.2799956222407037,1.0889433238463817,6,15,29,125220
+june15,June · 15 contracts,Wallets with boosted trees,rolling,rolling_hgb_XPUF,rolling_hgb_XPF,pooled,0.2196507211604359,-0.6905622324785682,1.285277504979653,6,15,29,125220
+june15,June · 15 contracts,Trees versus Ridge with PCA,static,static_hgb_XPF,static_ridge_XPF,equal_name,-23.230847717629857,-28.42197681379852,-16.87410304184085,15,15,29,125220
+june15,June · 15 contracts,Trees versus Ridge with PCA,static,static_hgb_XPF,static_ridge_XPF,pooled,-20.118961927007305,-25.47859907123306,-13.523139677495202,15,15,29,125220
+june15,June · 15 contracts,Trees versus Ridge with PCA,rolling,rolling_hgb_XPF,rolling_ridge_XPF,equal_name,-24.846676035297826,-29.99204441061986,-18.771683287737577,15,15,29,125220
+june15,June · 15 contracts,Trees versus Ridge with PCA,rolling,rolling_hgb_XPF,rolling_ridge_XPF,pooled,-21.095345699884103,-26.81701433481633,-14.861025263684391,15,15,29,125220

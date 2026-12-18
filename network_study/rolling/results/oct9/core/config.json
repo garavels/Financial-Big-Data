@@ -1,0 +1,59 @@
+{
+  "panel": "oct9",
+  "output": "network_study\\rolling\\results\\oct9\\core",
+  "tags": [
+    "SMSN",
+    "MSTR",
+    "MRVL",
+    "MRNA",
+    "CBRS",
+    "KIOXIA",
+    "COIN",
+    "LITE",
+    "RKLB"
+  ],
+  "target": "rv",
+  "minutes": 15,
+  "first": "2026-07-18 00:00:00+00:00",
+  "start": "2026-10-12 00:00:00+00:00",
+  "stop": "2026-11-18 00:00:00+00:00",
+  "window": "28D",
+  "every": "7D",
+  "modes": [
+    "static",
+    "rolling"
+  ],
+  "models": [
+    "ridge"
+  ],
+  "tree_specs": [],
+  "freeze_tree_grid": false,
+  "alphas": [
+    10.0
+  ],
+  "network": false,
+  "peer": true,
+  "legacy_cache": false,
+  "block": 3,
+  "reps": 1000,
+  "train_start": "2026-07-20 00:00:00+00:00",
+  "python": "3.12.6",
+  "reservoir_revision": "62c3c9408a9bcac3de26227aa2d14018480ea4d8",
+  "seed": 7,
+  "tree_seed": 0,
+  "versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "19.0.1",
+    "scipy": "1.15.1",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.0"
+  },
+  "rows": 95868,
+  "grid_rows": 318816,
+  "first_bin": "2026-10-12 00:00:00+00:00",
+  "last_bin": "2026-11-17 23:35:00+00:00",
+  "seconds": 28.17200000002049,
+  "peak_or_sampled_rss_mb": 439.72608,
+  "predictions_bytes": 8976378
+}

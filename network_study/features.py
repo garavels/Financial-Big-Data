@@ -66,9 +66,10 @@ def bin_grid(tmin: pd.Timestamp, tmax: pd.Timestamp):
 
 def build_trades(fills: pd.DataFrame, coin: str) -> pd.DataFrame:
     """One row per trade: buyer/seller addresses, notional, taker side."""
-    buys = fills.loc[fills.side == "buy",
-                     ["trade_id", "timestamp", "address", "notional",
-                      "price", "is_liquidation"]].rename(
+    cols = ["trade_id", "timestamp", "address", "notional", "price"]
+    if "is_liquidation" in fills:
+        cols.append("is_liquidation")
+    buys = fills.loc[fills.side == "buy", cols].rename(
         columns={"address": "buy_addr"})
     sells = fills.loc[fills.side == "sell",
                       ["trade_id", "address"]].rename(
@@ -312,16 +313,22 @@ def targets(mid1m: pd.Series, grid) -> pd.DataFrame:
 
 
 def network_features(trades: pd.DataFrame, grid, placebo: bool = False,
-                     seed: int = 0):
+                     seed: int = 0, *, chronological_codes: bool = False,
+                     graph_stats=None):
     """Z features: trailing 60-min counterparty network stats per bin."""
     n = len(grid) - 1
     rng = np.random.default_rng(seed)
 
-    both = pd.concat([trades.buy_addr, trades.sell_addr],
-                     ignore_index=True)
-    all_codes, _ = pd.factorize(both, sort=False)
-    buy_c = all_codes[:len(trades)]
-    sell_c = all_codes[len(trades):]
+    if chronological_codes:
+        # Never let a later first purchase reorder past seller-only nodes.
+        both = trades[["buy_addr", "sell_addr"]].to_numpy().ravel()
+        all_codes, _ = pd.factorize(both, sort=False)
+        buy_c, sell_c = all_codes[::2], all_codes[1::2]
+    else:
+        both = pd.concat([trades.buy_addr, trades.sell_addr], ignore_index=True)
+        all_codes, _ = pd.factorize(both, sort=False)
+        buy_c = all_codes[:len(trades)]
+        sell_c = all_codes[len(trades):]
     n_codes = int(all_codes.max()) + 1 if len(all_codes) else 0
     notion = trades.notional.values
     ts_i8 = trades.timestamp.values.astype("datetime64[ns]").astype(np.int64)
@@ -380,7 +387,11 @@ def network_features(trades: pd.DataFrame, grid, placebo: bool = False,
         if nnodes > 1:
             out["z_density"][b] = 2 * E / (nnodes * (nnodes - 1))
 
-        if E >= 1:
+        if E >= 1 and graph_stats is not None:
+            stats = graph_stats(eu, ev, w, fsum[nodes] / max(Vwin, 1e-12))
+            for key, value in zip(Z_COLS[2:-1], stats, strict=True):
+                out[key][b] = value
+        elif E >= 1:
             # weighted adjacency (compact node indexing)
             W = sp.coo_matrix((np.r_[w, w],
                                (np.r_[eu, ev], np.r_[ev, eu])),

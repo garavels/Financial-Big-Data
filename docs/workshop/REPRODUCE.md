@@ -1,5 +1,11 @@
 # Reproduce
 
+This page records the original static pipelines. For the pinned download,
+rolling refits, paired comparisons and check commands see [ROLLING.md](ROLLING.md).
+The "local" column below refers to the original research machine. A fresh
+clone has no feature, book or prediction Parquets. Keep the old `out`
+directories intact by using a separate checkout for the original shell drivers.
+
 Everything runs from the repo root with the project venv at `.venv/`
 (Python 3.12). All scripts are invoked as `.venv/bin/python <script>` from
 their own directory — every `run_all.sh` does `cd "$(dirname "$0")"`.
@@ -12,8 +18,8 @@ cd /path/to/Financial-Big-Data
 # collector additionally needs: websocket-client  (.venv has it)
 ```
 
-`requirements.txt` is sparse (yfinance, pandas, numpy, matplotlib,
-jupyter, pyarrow, python-igraph, powerlaw). The scripts actually import:
+Install `requirements-workshop.txt` for the workshop or `requirements.txt`
+for the workshop plus the earlier course notebooks. The scripts import
 `pandas, numpy, sklearn, scipy, pyarrow, fsspec, duckdb` (core benches);
 `websocket` (`hlcol` collector); `matplotlib` (figures only). No GPU, no
 DB server — duckdb is embedded.

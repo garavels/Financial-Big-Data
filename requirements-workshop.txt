@@ -1,0 +1,15 @@
+# Tested with Python 3.12.6
+numpy==1.26.4
+numba==0.61.2
+pandas==2.2.3
+scipy==1.15.1
+scikit-learn==1.7.2
+threadpoolctl==3.8.0
+matplotlib==3.10.0
+pyarrow==19.0.1
+fsspec[http]==2025.9.0
+duckdb==1.4.3
+psutil==7.0.0
+websocket-client==1.9.2
+tzdata
+pytest>=8
